@@ -21,8 +21,21 @@
 | 15 | Do you want screen on the device to display the question or app? | creating app is better than screen | F |
 | 16 | Do you want to add any additional device? |  disc with fan embbeded in it can display colour | F |
 | 17 | Do you want to display time and temp? | adding things like clock and thermometer | F |
+## 
+ #  1.2 Prioritize the identified design objectives
+  ## # prepare a list of design objectives priority among various is set through a technique called pairwise comparison chart
+##  
+| sl.no | objectives |
+| ----- | ---------- | 
+| 1 | quality of music |
+| 2 | entertainment purpose |
+| 3 | ease of use |
+| 4 | affordable |
+| 5 | durable |
+| 6 | comapatible |
  
-  
+ 
+    
                                                          
 
 
