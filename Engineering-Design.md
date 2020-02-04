@@ -20,7 +20,7 @@
 | 14 | Do you want to play any background music | play background music  depend on user mood | F |
 | 15 | Do you want screen on the device to display the question or app? | creating app is better than screen | F |
 | 16 | Do you want to add any additional device? |  disc with fan embbeded in it can display colour | F |
- 
+| 17 |
  
   
                                                          
