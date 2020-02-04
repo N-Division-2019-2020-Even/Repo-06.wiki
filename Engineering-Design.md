@@ -49,8 +49,9 @@
      Display background music depend on user mood.
      Creating a application.
      Adding things like clock and thermometer.
-     Making it portable.
-    Design a product to detect the mood of the user, using the answer given by the user to the questions that are been asked by the device.The device should be able to display different patterns  and colours of light and it should be able to play music according to user's mood. The device should be portable and dimensions should not exceed 20.cubic inch. and it should contain additional device to display colour based on user mood.the device should be user friendly,durable and compatible the cost should not exceed 3000 rs and it should get completed within 90 days.
+     Making it portable
+# problem statement
+  ###  Design a product to detect the mood of the user, using the answer given by the user to the questions that are been asked by the device.The device should be able to display different patterns  and colours of light and it should be able to play music according to user's mood. The device should be portable and dimensions should not exceed 20.cubic inch. and it should contain additional device to display colour based on user mood.the device should be user friendly,durable and compatible the cost should not exceed 3000 rs and it should get completed within 90 days.
     
  
     
