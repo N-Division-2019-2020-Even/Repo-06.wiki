@@ -33,7 +33,10 @@
 | 4 | affordable |
 | 5 | durable |
 | 6 | comapatible |
- 
+ objectives
+   Design a portable and user friendly device (mood enhancer) which should play music and display various paterns of light  after detecting the mood of the user. It should be long lasting.
+   
+    
  
     
                                                          
