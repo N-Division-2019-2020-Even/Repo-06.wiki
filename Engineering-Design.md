@@ -37,8 +37,20 @@
 
 
 ## objectives
-   Design a portable and user friendly device (mood enhancer) which should play music and display various paterns of light  after detecting the mood of the user. It should be long lasting. yes yes yes yes yes
-   
+   Design a portable and user friendly device (mood enhancer) which should play music and display various paterns of light  after detecting the mood of the user. It should be long lasting. 
+## Identify constraints
+      Cost should not exceed 3000 rs
+      Device construction should be done within 90 days
+      Device should work continuously for 3 hours
+      Volume of the device should not exceed 20.cubic inch
+ ## Establish functions
+     It should play pleasent music and display light.
+     Display colour of light depend on user mood.
+     Display background music depend on user mood.
+     Creating a application.
+     Adding things like clock and thermometer.
+     Making it portable.
+    Design a product to detect the mood of the user, using the answer given by the user to the questions that are been asked by the device.The device should be able to display different patterns  and colours of light and it should be able to play music according to user's mood. The device should be portable and dimensions should not exceed 20.cubic inch. and it should contain additional device to display colour based on user mood.the device should be user friendly,durable and compatible the cost should not exceed 3000 rs and it should get completed within 90 days.
     
  
     
