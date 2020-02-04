@@ -30,7 +30,7 @@
 * Portable.
 * Lightweight.
 
-## Prioritize the identified design objectives:
+### Prioritize the identified design objectives:
 Prepare a list of design objectives priority among various is set through a technique called pairwise comparison chart:
 
 | SL. NO | OBJECTIVES |
