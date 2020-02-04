@@ -2,4 +2,3 @@
 ---
 ---
 ## PROBLEM DEFINITION
-Designing an autonomous/wireless decorative bot that is portable, user-friendly and durable that can be used as a primary light or a decorative item. The bot should be able to detect places that are frequently accommodated as well as be able to respond to hand gestures. The bot should consist of intricate moving lights similar to intelligent lighting. It should also have the ability to sense the touch and display dates, times and temperature while not compromising on the entertainment aspect. The bot should have an endurance of nearly 3-4 hours while not exceeding the dimensions of 10-12 cubic inches. It should be completed within 3 months’ time while not costing more than Rs. 3000 and should qualify as a product for the age group of above 5.
