@@ -1,5 +1,10 @@
-![abc](http://kletecheresults.contineo.in/components/com_examresult/assets/images/header.png)# Team 6
-## Bharat
-## Eshwari
-## Rohan
-## Sandeep
+# ABOUT TEAM
+---
+### Team members:
+* Bharat - 1456
+* Eshwari - 1422
+* Rohan - 1426
+* Sandeep - 1451
+
+
+![](https://kletech.b-cdn.net/wp-content/uploads/2018/03/KLE-Tech-logo.png)
