@@ -2,5 +2,28 @@
 ---
 ---
 ## PROBLEM DEFINITION
-|sl no|questions such as|requirments|OFC|
+| sl.no | questions such as | requirements | ofc |
+| ----- | ----------------- | ------------ | --- |
+| 1 | What task do you want your device to perform? | it should play pleasent music and display light| F |
+| 2 | What other features do you want to add? | it should be user friendly | 0 |
+| 3 | What is the purpose of design? | to enhance the mood of user | 0 |
+| 4 | How should be intensity of music? | intensity of the sound should be varied acc.to music | 0 |
+| 5 | What should be durability of your product? | long time usage is required | 0 |
+| 6 | What should be the size of your device? | it should be portable | 0 |
+| 7 | What materials are to be used for building your device? | materials with light weight should be used | 0 |
+| 8 | What should the range from which the device can be controlled? | 1000 inch | C |
+| 9 | In how many days should the device get ready? | within 90 days | C |
+| 10 | What should be the price of the device? | price should not exceed 3000 | C |
+| 11 | How many hours do you want your device to perform? | device should atleast perform 3 hours | C | 
+| 12 | What are the dimensions of your device? | 20.cubic inch | C |
+| 13 | Do you want anything to display | display colour of light depend on user mood | F |
+| 14 | Do you want to play any background music | play background music  depend on user mood | F |
+| 15 | Do you want screen on the device to display the question or app? | creating app is better than screen | F |
+| 16 | Do you want to add any additional device? |  disc with fan embbeded in it can display colour | F |
+ 
+ 
+  
+                                                         
+
+
 
