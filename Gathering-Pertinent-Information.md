@@ -1,6 +1,6 @@
 # GATHERING PERTINENT INFORMATION
 ---
----
+
 ## ENGINEERING EXPLORATION
 Engineering exploration is an interactive course which aims at the following outcomes:
 * Applying the knowledge of science and mathematics to solving real-world problems.
