@@ -15,7 +15,7 @@ _**Jayanthi electronics are into the business of producing indoor decorative. Th
 The team is expected to present a successful project on the given need statement. This, however, is possible only if there is a proper approach to the process. Our team decided to spend time gathering information and doing literature surveys about the given need statement. The literature survey further will transform into the actual implementation phase. So this report contains a literature survey conducted by our team.
 
 ### 1. INFORMATION SOURCE
-The project begins with the need statement being the only piece of information available to us. We need to gather as much information as we can so as to get a good grip on what the need statement is all about.
+The project begins with the need statement being the only piece of information available to us. We need to gather as much information as we can to get a good grip on what the need statement is all about.
 
 **_What kind of information sources are to be searched?_**
 
@@ -29,7 +29,7 @@ The team decided to keep a broader perspective and searched for information onli
 **_What are the existing solutions to the problem?_**
 
 A problem or an issue that is prevalent in the present world is ought to have some existing solutions. Though these solutions might not be ideal as they could have some shortcomings, we decided to list them out so that we can take them as a reference to better our project. 
-There are many solutions with respect to the given need statement. There are prototypes that display intricate designs and shapes.
+There are many solutions concerning the given need statement. Some prototypes display intricate designs and shapes.
 
 ### 3. DIY PROJECTS
 **_Have you gone through any DIY projects?_**
@@ -42,9 +42,9 @@ There are many solutions with respect to the given need statement. There are pro
 * LED matrix display: It displays the day of the week, month, year, time, temperature and humidity. [[6]](https://create.arduino.cc/projecthub/ericBcreator/arduino-32x8-led-matrix-info-display-6e1035?ref=tag&ref_id=lights&offset=6 )
 * Arduino Memory Game: Memory game with LEDs. [[7]](https://create.arduino.cc/projecthub/Jerepondumie/make-an-arduino-memory-game-73f55e?ref=tag&ref_id=lights&offset=14)
 * Arduino Sunflower: The sunflower follows the light using a servo motor and two photoresistors. [[8]](https://create.arduino.cc/projecthub/Rick_Findus/arduino-sunflower-c4fd84?ref=tag&ref_id=lights&offset=12)
-* Everblooming Tulip: Mechanical tulip sculpture that blooms with just gentle touch and can shine into any color of a rainbow. [[9]](https://create.arduino.cc/projecthub/jiripraus/ever-blooming-mechanical-tulip-1b0323?ref=tag&ref_id=lights&offset=17)
+* Everblooming Tulip: Mechanical tulip sculpture that blooms with just gentle touch and can shine into any colour of a rainbow. [[9]](https://create.arduino.cc/projecthub/jiripraus/ever-blooming-mechanical-tulip-1b0323?ref=tag&ref_id=lights&offset=17)
 
-## 4. INVENTORY AND RESOURCES
+### 4. INVENTORY AND RESOURCES
 Resources are the main part of a project. Wise usage of resources is of utmost importance. 
 
 **_What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects)?_**
@@ -63,7 +63,7 @@ The need statement has a few solutions that are already available in the market.
 
 ![](https://hackster.imgix.net/uploads/attachments/318830/maxresdefault_Zd3qyC30CY.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
 
-* Lightsaber: A totally RGB controlled lightsaber.
+* Lightsaber: A RGB controlled lightsaber.
 
 ![](https://hackster.imgix.net/uploads/attachments/1053780/_1Uhn6pc63h.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
 
@@ -87,7 +87,7 @@ The need statement has a few solutions that are already available in the market.
 
 ![](https://hackster.imgix.net/uploads/attachments/350342/img_0443_hAAPws9H6J.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
 
-* Everblooming Tulip: Mechanical tulip sculpture that blooms with just gentle touch and can shine into any color of a rainbow.
+* Everblooming Tulip: Mechanical tulip sculpture that blooms with just gentle touch and can shine into any colour of a rainbow.
 
 ![](https://hackster.imgix.net/uploads/attachments/763359/p2113245_EChF5MPsil.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
 
