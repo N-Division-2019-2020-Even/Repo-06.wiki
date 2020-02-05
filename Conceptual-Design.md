@@ -15,7 +15,7 @@
 
 ### Morphological Chart
 | SL. NO | Functions |Means 1| Means 2| Means 3| Means 4 |Means 5|
-| --- | --- |
+| --- | --- | --- | --- | --- | --- | --- |
 |1|Changing lights|LED's|Lasers|Reflective|CEC lights| Miniature lights|
 
 
