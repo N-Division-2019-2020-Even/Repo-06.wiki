@@ -1,7 +1,7 @@
 # CONCEPTUAL DESIGN
 ---
 ### Overview functions of the device
-| Slno | Main functions |
+| SL. NO | MAIN FUNCTIONS |
 | --- | --- |
 |1|Changing lights|
 |2|Music|
@@ -10,5 +10,6 @@
 |5|Power source|
 |6|Decorative mechanism|
 
-###Function Tree
+### Function Tree
+![](file:///C:/Users/HP/Pictures/Screenshots/Screenshot%20(1).png)
 
