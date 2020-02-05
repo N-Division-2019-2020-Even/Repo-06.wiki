@@ -1,7 +1,8 @@
 # CONCEPTUAL DESIGN
 ---
 ### Overview functions of the device
-|Slno|Main functions|
+| Slno | Main functions |
+| --- | --- |
 |1|Changing lights|
 |2|Music|
 |3|Display questions|
