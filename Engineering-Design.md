@@ -11,16 +11,16 @@
 | 4 | How should be the intensity of music? | Intensity of the sound should be varied according to music | O |
 | 5 | What should be the durability of your product? | Longtime usage is required | O |
 | 6 | What should be the size of your device? | It should be portable | O |
-| 7 | What materials are to be used for building your device? | Materials with lightweight should be used | O |
-| 8 | What should the range from which the device can be controlled? | 1000 inch | C |
+| 7 | What materials are to be used for building your device? | Lightweight materials should be used | O |
+| 8 | What should the range from which the device can be controlled? | 10 meters | C |
 | 9 | In how many days should the device get ready? | Within 90 days | C |
-| 10 | What should be the price of the device? | Price should not exceed 3000 | C |
+| 10 | What should be the price of the device? | Price should not exceed Rs. 3000 | C |
 | 11 | How many hours do you want your device to perform? | Device should at least perform 3 hours | C | 
 | 12 | What are the dimensions of your device? | 20 cubic inches | C |
 | 13 | Do you want anything to display | Display colour of light depend on user mood | F |
 | 14 | Do you want to play any background music | Play background music depend on user mood | F |
 | 15 | Do you want the screen on the device to display the question or app? | Creating app is better than screen | F |
-| 16 | Do you want to add any additional device? |  Disc with fan embedded in it can display colour | F |
+| 16 | Do you want to add any additional device? |  Disc with fan embedded in it can display colour/Bubble maker/Laser lights/Ribbon mechanism| F |
 | 17 | Do you want to display time and temp? | Adding things like clock and thermometer | F |
 
 ### Objectives:
@@ -57,4 +57,4 @@ Prepare a list of design objectives priority among various is set through a tech
 * Making it portable.
 
 ### Problem statement
-_**Design a product to detect the mood of the user, using the answer given by the user to the questions that are been asked by the device. The device should be able to display different patterns and colours of light and it should be able to play music according to the user's mood. The device should be portable and dimensions should not exceed 20.cubic inch. and it should contain an additional device to display colour based on user mood. the device should be user-friendly, durable and compatible the cost should not exceed 3000 rs and it should get completed within 90 days.**_                                 
+_**Design a product to detect the mood of the user, based on the answers given by the user to the questions that are been asked by the device. The device should be able to display different patterns and colours of light and it should be able to play music according to the user's mood. The device should be portable and dimensions should not exceed 20 cubic inches. The device should be user-friendly, durable and compatible with android and the cost should not exceed Rs. 3000 and it should get completed within 90 days.**_                                 
