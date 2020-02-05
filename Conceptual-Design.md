@@ -11,5 +11,5 @@
 |6|Decorative mechanism|
 
 ### Function Tree
-![](file:///C:/Users/HP/Pictures/Screenshots/Screenshot%20(1).png)
+![](https://github.com/N-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20(1).png?raw=true)
 
