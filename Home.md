@@ -1,3 +1,5 @@
+![](https://kletech.b-cdn.net/wp-content/uploads/2018/03/KLE-Tech-logo.png)
+---
 # ABOUT TEAM
 ---
 ### Team members:
@@ -7,6 +9,3 @@
 |Rohan|1426|
 |Sandeep|1451|
 |Bharat|1456|
-
-
-           ![](https://kletech.b-cdn.net/wp-content/uploads/2018/03/KLE-Tech-logo.png)
