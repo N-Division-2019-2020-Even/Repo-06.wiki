@@ -1,22 +1,35 @@
-The subsystem like displaying of colour and playing music depends on the first subsystem which accepts user input and decides the scores and indirectly deciding the mood acc to which the lights are displayed by second sub system
+The displaying of colour and playing music depends on the first subsystem which accepts user input and decides the scores and indirectly deciding the mood according to which the lights are displayed by the second subsystem.
+The fourth subsystem is displaying date-time temp only when the device is on.
 
-  #  MOODS AND SCORES
+### Subsystems Identified 
 
-       * total number of questions=5
-        * each has 5 options:strongly disagree,agree,can't say,disagree,strongly disagree.
-             Score for each option is:
-               * Strongly agree=4.
-               * Agree=3.
-               * Can't say=2.
-               * Disagree=1.
-               *Strongly disagree=0.
+1. User Input Unit
+2. Light & Music Unit
 
-|SL.NO|SCORE(X)|MOOD|
-| --- | --- | --- |
-|1| 0<=X<5|SAD|
-|2| 5<=X<10 |Anxious|
-|3| 10<=X<15 |Distracted .|
-|4| 15<=X<=20 |HAPPY .|
+### Interface Performance Specifications
 
-Music is been played by third sub system and fourth sub system is displaying date time temp only when the device is on. 
+|USER INPUT UNIT|LIGHT AND MUSIC UNIT|
+|---|---|
+|Material Interaction|&#10003;|
+|Data Interaction|&#10003;|
+|Spatial Interaction|&#10003;|
+
+
+|LIGHT AND MUSIC UNIT|USER INPUT UNIT|
+|---|---|
+|Material Interaction|&#10003;|
+|Data Interaction|-|
+|Spatial Interaction|&#10003;|
+---
+|USER INPUT UNIT|LIGHT AND MUSIC UNIT|
+|---|---|
+|Material Interaction|Specification: 1. Housed inside the model.|
+|Data Interaction|Specification: 1. Receive user score.|
+|Spatial Interaction|Specification: 1.	No degrees of freedom.|
+
+|LIGHT AND MUSIC UNIT|USER INPUT UNIT|
+|---|---|
+|Material Interaction|Specification: 1. Housed inside the model.|
+|Data Interaction|-|
+|Spatial Interaction|Specification: 1.	No degrees of freedom.|
 
