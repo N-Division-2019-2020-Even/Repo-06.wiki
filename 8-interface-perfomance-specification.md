@@ -1,4 +1,4 @@
-### The first the subsystem like displaying of colour and playing music depends on the first subsystem which accepts user input and decides the scores and indirectly deciding the mood acc to which the lights are displayed by second sub system.
+######  The first the subsystem like displaying of colour and playing music depends on the first subsystem which accepts user input and decides the scores and indirectly deciding the mood acc to which the lights are displayed by second sub system.
 
 
      #  ### _### MOODS AND SCORES_
