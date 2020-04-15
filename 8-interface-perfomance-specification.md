@@ -15,3 +15,4 @@ The first the subsystem like displaying of colour and playing music depends on t
 |2| 5<=X<10 |Anxious|
 |3| 10<=X<15 |Distracted .|
 |4| 15<=X<=20 |HAPPY .|
+
