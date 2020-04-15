@@ -1,5 +1,4 @@
-## ######  The first the subsystem like displaying of colour and playing music depends on the first subsystem which accepts user input and decides the scores and indirectly deciding the mood acc to which the lights are displayed by second sub system.
-
+the subsystem like displaying of colour and playing music depends on the first subsystem which accepts user input and decides the scores and indirectly deciding the mood acc to which the lights are displayed by second sub system
 
   #  MOODS AND SCORES
 
@@ -18,4 +17,6 @@
 |2| 5<=X<10 |Anxious|
 |3| 10<=X<15 |Distracted .|
 |4| 15<=X<=20 |HAPPY .|
+
+Music is been played by third sub system and fourth sub system is displaying date time temp only when the device is on. 
 
