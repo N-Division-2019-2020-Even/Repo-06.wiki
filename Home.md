@@ -3,9 +3,9 @@
 # ABOUT TEAM
 ---
 ### Team members:
-|NAME|ROLL NUMBER|
-|---|---|
-|Eshwari|1422|
-|Rohan|1426|
-|Sandeep|1451|
-|Bharat|1456|
+|NAME|ROLL NUMBER|USN|
+|---|---|---|
+|Eshwari|1422|01FE19BCS023|
+|Rohan|1426|01FE19BCS027|
+|Sandeep|1451|01FE19BEC269|
+|Bharat|1456|01FE19BEC274|
